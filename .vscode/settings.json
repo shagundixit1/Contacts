@@ -1,0 +1,6 @@
+{
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar",
+    "C:/Users/shagu/OneDrive/Desktop/javafx-sdk-17.0.15/lib/*.jar"
+  ]
+}
